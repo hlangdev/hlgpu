@@ -4,7 +4,7 @@
 
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-green.svg)](LICENSE)
 
-GPU compute runtime and SPIR-V kernel builder for the [H](https://github.com/hlangdev/h-lang) programming language.
+GPU compute runtime and SPIR-V kernel builder for the [H](https://github.com/hlangdev/H) programming language.
 
 `hlgpu` compiles directly with `hlc` and has no external build dependencies. At runtime it loads Vulkan dynamically (`libvulkan`, MoltenVK, or `vulkan-1.dll`) with no link-time Vulkan dependency.
 
@@ -17,7 +17,7 @@ GPU compute runtime and SPIR-V kernel builder for the [H](https://github.com/hla
 
 ## Installation
 
-Requires the [H toolchain](https://github.com/hlangdev/h-lang) (`hlc` and `hlpkg`).
+Requires the [H toolchain](https://github.com/hlangdev/H) (`hlc` and `hlpkg`).
 
 Pin `hlgpu` as a dependency with `hlpkg`:
 
@@ -100,7 +100,7 @@ end
 ## Documentation & Related Projects
 
 - [CHANGELOG.md](CHANGELOG.md): Release history.
-- [h-lang](https://github.com/hlangdev/h-lang): The H compiler and standard library.
+- [H](https://github.com/hlangdev/H): The H compiler and standard library.
 - [hllibs](https://github.com/hlangdev/hllibs): Library collection for H.
 
 ## License
